@@ -2,6 +2,7 @@
 
 * https://realpython.com/intro-to-pyenv/
 * https://medium.com/@derejehinsermu2/install-pyenv-and-pyenv-virtualenv-linux-debian-7568751e2f6e
+* https://stackoverflow.com/questions/73566474/unable-to-locate-package-python-openssl
 
 Note the change to the following line from the above tutorial - python3-openssl
 
