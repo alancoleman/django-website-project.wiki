@@ -7,3 +7,10 @@
 Note the change to the following line from the above tutorial - python3-openssl
 
 `sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev libncursesw5-dev xz-utils tk-dev libffi-dev liblzma-dev python3-openssl git`
+
+List available versions of Python to install
+`pyenv install -l`
+Install Python
+`pyenv install 3.12.2`
+Show versions 
+`pyenv versions`
