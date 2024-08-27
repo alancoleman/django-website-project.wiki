@@ -12,7 +12,7 @@ How to install ZSH on Ubuntu:
 https://www.redswitches.com/blog/install-zsh-#ubuntu/#:~:text=Zsh%2C%20or%20Z%20Shell%2C%20is,commands%2C%20and%20improved%20customization%20options.
 
 ## Create a directory
-`Documents mkdir python 
-Documents cd python 
-mkdir django-website
-cd django-website `
+`Documents mkdir python`
+`Documents cd python` 
+`mkdir django-website`
+`cd django-website `
